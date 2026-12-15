@@ -1,4 +1,4 @@
-# Bhavi Kenia | Aspiring Cybersecurity Analyst
+# Bhavi Kenia
 
 I’m a Computer Science major passionate about cybersecurity, ethical hacking, and computer science.  
 I focus on writing clean code, building practical projects, and learning continuously.
